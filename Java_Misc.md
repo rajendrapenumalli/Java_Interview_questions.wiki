@@ -1,2 +1,2 @@
-What is Serialization and Deserialization?
-How to run a JAR file through command prompt?
+1. What is Serialization and Deserialization?
+1. How to run a JAR file through command prompt?
